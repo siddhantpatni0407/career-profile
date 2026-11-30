@@ -5,6 +5,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?logo=github)](https://github.com/siddhantpatni0407)
 
 Pune, Maharashtra, India  
+Contact: +91-7588811796
 Email: [siddhant4patni@gmail.com](mailto:siddhant4patni@gmail.com)
 
 ---
@@ -22,8 +23,6 @@ I enjoy solving technical problems, improving application reliability, contribut
 ## Resume
 
 **Download my resume:** [Siddhant Patni — Java Microservices Developer (PDF)](./Siddhant_Patni_Java_Microservices_Dev_8_Yrs_Exp.pdf)
-
-> Add the PDF resume to the root of this repository using the exact filename above. If you use a different filename, update the link in this README.
 
 ## Technical Skills
 
